@@ -1,4 +1,4 @@
 # Hello
 i'm Backend programmer 👨🏽‍💻
-# love big problems
+# obsessed with problems
 currently in Latvia, Riga

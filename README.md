@@ -1,4 +1,4 @@
 # Hello
 i'm Backend engineer👨🏽‍💻
-# obsessed with problems
+# Do one thing Do it well
 currently in Latvia, Riga

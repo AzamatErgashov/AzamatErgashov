@@ -3,5 +3,6 @@ i'm Backend engineer👨🏽‍💻
 # Do one thing Do it well
 currently in Latvia, Riga
 <p align="center">
-  <img src="./Tungi osmon ostida mushakboziya.gif" width="400">
+  <img src="./Tungi osmon ostida mushakboziya.gif" width="600"
+    alt="Fireworks animation"">
 </p>

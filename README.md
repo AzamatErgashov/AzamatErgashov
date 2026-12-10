@@ -4,5 +4,5 @@ i'm Backend engineer👨🏽‍💻
 currently in Latvia, Riga
 <p align="center">
   <img src="./Tungi osmon ostida mushakboziya.gif" width="600"
-    alt="Fireworks animation"">
+    alt="Fireworks animation" height="311"">
 </p>

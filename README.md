@@ -1,5 +1,5 @@
 # Hello
-i'm Backend engineer👨🏽‍💻
+i'm Backend&DevOps engineer👨🏽‍💻
 # Do one thing Do it well
 currently in Latvia, Riga
 <p align="center">
